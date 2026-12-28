@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Ruang Jeda Sebentar — ruang kecil untuk membaca cerita pendek Islami, hadis, dan renungan yang menemani harimu."
+    />
+    <meta name="theme-color" content="#fbf6ef" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ruang Jeda Sebentar" />
+    <meta property="og:title" content="Ruang Jeda Sebentar — Beri ruang untuk bertumbuh" />
+    <meta property="og:description" content="Cerita pendek Islami, hadis, dan renungan untuk menemani jedamu." />
+    <meta property="og:image" content="assets/banner-jeda.png" />
+    <meta property="og:image:alt" content="Jeda Sebentar — cerita pendek Islami, hadis dan dalil setiap hari" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ruang Jeda Sebentar — Beri ruang untuk bertumbuh" />
+    <meta name="twitter:description" content="Cerita pendek Islami, hadis, dan renungan untuk menemani jedamu." />
+    <meta name="twitter:image" content="assets/banner-jeda.png" />
+    <title>Ruang Jeda Sebentar — Beri ruang untuk bertumbuh</title>
+    <link rel="icon" type="image/png" href="assets/logo-jeda.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#beranda" aria-label="Ruang Jeda Sebentar, beranda">
+          <img src="assets/logo-jeda.png" alt="" />
+          <span>ruangjeda<span class="brand-accent">sebentar</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+          <span class="sr-only">Buka menu</span>
+          <span></span><span></span>
+        </button>
+        <nav class="main-nav" id="main-nav" aria-label="Navigasi utama">
+          <a href="#bacaan">Bacaan</a>
+          <a href="#channel">Channel</a>
+          <a href="#tentang">Tentang</a>
+          <a class="nav-cta" href="#bacaan">Temukan jedamu <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container" id="beranda">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Ruang tenang di tengah hari</p>
+          <h1>Ambil jeda.<br /><span>Temukan makna.</span></h1>
+          <p class="hero-description">
+            Tak perlu pergi jauh untuk merasa lebih dekat. Luangkan sebentar untuk membaca,
+            merenung, lalu kembali melangkah dengan hati yang lebih lapang.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#bacaan">Mulai membaca <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#tentang">Kenali Ruang Jeda Sebentar <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="note-mark" aria-hidden="true">✳</span>
+            <p><strong>Satu cerita kecil,</strong><br />bisa mengubah cara kita memandang hari.</p>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img
+            src="assets/banner-jeda.png"
+            alt="Jeda Sebentar — cerita pendek Islami, hadis dan dalil setiap hari"
+          />
+          <div class="art-caption"><span aria-hidden="true">✦</span> Baca pelan-pelan, tak perlu terburu-buru.</div>
+        </div>
+        <a class="scroll-cue" href="#bacaan" aria-label="Gulir ke bacaan"><span></span></a>
+      </section>
+
+      <section class="daily-section" aria-labelledby="daily-title">
+        <div class="container daily-inner">
+          <div class="daily-label">
+            <span class="sun-icon" aria-hidden="true">☼</span>
+            <div><p class="eyebrow">Pengingat hari ini</p><p class="daily-date" id="today-date"></p></div>
+          </div>
+          <div class="daily-quote">
+            <h2 id="daily-title">Hati juga perlu waktu untuk pulang.</h2>
+            <p><span id="daily-text"></span> <span class="daily-source" id="daily-source"></span></p>
+          </div>
+          <span class="daily-sparkle" aria-hidden="true">✳</span>
+        </div>
+      </section>
+
+      <section class="reading-section container" id="bacaan">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Temani jedamu</p>
+            <h2>Bacaan yang <span>menenangkan.</span></h2>
+          </div>
+          <p class="section-intro">Pilih yang paling kamu butuhkan hari ini. Bacanya sebentar saja.</p>
+        </div>
+
+        <div class="reading-tools">
+          <div class="filter-list" role="group" aria-label="Filter jenis bacaan">
+            <button class="filter-button is-active" type="button" data-filter="Semua" aria-pressed="true">Semua</button>
+            <button class="filter-button" type="button" data-filter="Kisah" aria-pressed="false">Cerita pendek</button>
+            <button class="filter-button" type="button" data-filter="Hadis" aria-pressed="false">Hadis & dalil</button>
+            <button class="filter-button" type="button" data-filter="Refleksi" aria-pressed="false">Renungan</button>
+          </div>
+          <label class="search-box">
+            <span class="sr-only">Cari bacaan</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+            <input id="search-input" type="search" placeholder="Cari bacaan..." autocomplete="off" />
+          </label>
+        </div>
+
+        <div class="story-grid" id="story-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>Belum ada bacaan yang cocok. Coba kata kunci lain, ya.</p>
+        <div class="reading-footer">
+          <span class="footer-flower" aria-hidden="true">✳</span>
+          <p>Pelan-pelan saja. Kamu sedang bertumbuh.</p>
+          <button class="saved-toggle" type="button" aria-pressed="false" id="saved-toggle">
+            <span aria-hidden="true">♡</span> Bacaan tersimpan <span class="saved-count" id="saved-count">0</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="channel-section" id="channel" aria-labelledby="channel-title">
+        <div class="container channel-panel">
+          <div class="channel-copy">
+            <p class="eyebrow">Lanjutkan jedamu di YouTube</p>
+            <h2 id="channel-title">Cerita singkat,<br /><span>makna yang tinggal.</span></h2>
+            <p>
+              Kisah keseharian dan pengingat Islami dari channel
+              <strong>@ruangjedasebentar</strong>. Tonton sebentar, bawa baiknya sepanjang hari.
+            </p>
+            <a
+              class="channel-button"
+              href="https://www.youtube.com/@ruangjedasebentar"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Buka channel YouTube <span aria-hidden="true">↗</span></a>
+            <div class="channel-social-wrap">
+              <p>Ikuti juga di</p>
+              <nav class="channel-social" aria-label="Media sosial Ruang Jeda Sebentar">
+                <a href="https://www.instagram.com/ruangjedasebentaer/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @ruangjedasebentaer">
+                  <span class="social-glyph" aria-hidden="true">◎</span> Instagram
+                </a>
+                <a href="https://www.tiktok.com/@ruangjedasebentaer" target="_blank" rel="noopener noreferrer" aria-label="TikTok @ruangjedasebentaer">
+                  <span class="social-glyph" aria-hidden="true">♪</span> TikTok
+                </a>
+              </nav>
+            </div>
+          </div>
+          <div class="shorts-preview" aria-hidden="true">
+            <div class="short-tile short-tile-one">
+              <strong>BISA<br />BANTU.</strong>
+              <small>Saling menolong</small>
+            </div>
+            <div class="short-tile short-tile-two">
+              <strong>Jangan<br />marah.</strong>
+              <small>Belajar menahan diri</small>
+            </div>
+            <div class="short-tile short-tile-three">
+              <strong>Tiga amal<br />yang tak terputus</strong>
+              <small>Pengingat kebaikan</small>
+            </div>
+          </div>
+        </div>
+        <div class="container video-heading">
+          <div>
+            <p class="eyebrow">Channel YouTube</p>
+            <h3>Video baru otomatis hadir di sini.</h3>
+          </div>
+        </div>
+        <div class="container youtube-playlist-wrap">
+          <div class="youtube-playlist">
+            <iframe
+              src="https://www.youtube.com/embed/videoseries?list=UUuxdy7hNZAWg1Ja5pd-XDfw&amp;rel=0"
+              title="Playlist video terbaru Ruang Jeda Sebentar"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <p class="player-note">
+            Video baru akan mengikuti unggahan channel
+            <a href="https://www.youtube.com/@ruangjedasebentar" target="_blank" rel="noopener noreferrer">
+              @ruangjedasebentar <span aria-hidden="true">↗</span>
+            </a>
+          </p>
+        </div>
+      </section>
+
+      <section class="about-section" id="tentang">
+        <div class="container about-inner">
+          <div class="about-symbol"><img src="assets/logo-jeda.png" alt="" /></div>
+          <div class="about-copy">
+            <p class="eyebrow">Tentang Ruang Jeda Sebentar</p>
+            <h2>Karena hati pun<br />butuh <span>ruang.</span></h2>
+            <p>
+              Ruang Jeda Sebentar adalah teman singgah untukmu yang ingin belajar, mengingat, dan
+              menguatkan hati lewat kisah serta pengingat Islami—satu jeda kecil setiap hari.
+            </p>
+            <a class="about-link" href="#bacaan">Temukan bacaanmu <span aria-hidden="true">↗</span></a>
+            <a class="contact-link" href="https://www.instagram.com/ruangjedasebentaer/" target="_blank" rel="noopener noreferrer">
+              Punya saran cerita? <strong>Kirim pesan di Instagram <span aria-hidden="true">↗</span></strong>
+            </a>
+          </div>
+          <div class="about-stamp" aria-hidden="true">TARIK NAPAS<br />BACA SEBENTAR<br />LANJUTKAN LANGKAH</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand footer-brand" href="#beranda">
+          <img src="assets/logo-jeda.png" alt="" />
+          <span>ruangjeda<span class="brand-accent">sebentar</span></span>
+        </a>
+        <p>Channel <strong>@ruangjedasebentar</strong> · Sebuah jeda kecil untuk hati yang lebih lapang.</p>
+        <span class="copyright">© <span id="current-year"></span> Ruang Jeda Sebentar</span>
+      </div>
+    </footer>
+
+    <dialog class="story-dialog" id="story-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" type="button" aria-label="Tutup bacaan">×</button>
+      <p class="eyebrow" id="dialog-category"></p>
+      <h2 id="dialog-title"></h2>
+      <p class="dialog-meta" id="dialog-meta"></p>
+      <div class="dialog-body" id="dialog-body"></div>
+      <p class="dialog-source" id="dialog-source"></p>
+    </dialog>
+  </body>
+</html>
